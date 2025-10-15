@@ -1,0 +1,287 @@
+body{
+    background-image: url(https://blogs.windows.com/wp-content/uploads/sites/2/2021/10/Windows-11-Bloom-Screensaver-Dark-scaled.jpg);
+    background-size: cover;
+display: flex
+;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+}
+
+.logos{
+    width: 90px;
+    height: 90px;
+    margin: 0;
+    padding: 1%;
+    display: inline-block;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    padding-left: 20%;
+}
+
+.text-to-logo{
+    display: flex;
+    align-items: center;
+    margin-top: 0 auto;
+    color: white;
+    padding-left: 10%;
+}
+
+.text-to-logo-pc{
+    display: flex;
+    align-items: center;
+    margin-top: 0 auto;
+    color: white;
+    padding-left: 22%;
+}
+
+.text-to-logo-con{
+    display: flex;
+    align-items: center;
+    margin-top: 0 auto;
+    color: white;
+    padding-left: 15%;
+}
+
+.task-bar{
+    background-color: #2e2836c0;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    margin-top: 33.5%;
+}
+
+.task-bar-web{
+    height: 50px max-content;
+    background-color: #2e2836c0;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.logo-to-taskbar{
+    opacity: 1;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+*{
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+
+}
+
+h6{
+    color: #030c1d;
+        padding-left: 1.5%;
+    padding-right: 1%;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+}
+
+li{
+    color: #030c1d;
+        padding-left: 1.5%;
+    padding-right: 1%;
+    font-family: "Roboto", sans-serif;
+}
+
+.window-header{
+    background-color: rgb(235, 235, 235);
+    background-color: #f0f0f0;
+    height: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    border-radius: 10px;
+    padding-bottom: 1%;
+}
+
+.window-links{
+    display: flex;
+    flex-direction: row-reverse;
+
+}
+
+.window-text{
+    width: 100%;
+}
+h5{
+    padding-left: 1.5%;
+    padding-right: 1%;
+    font-family: "Roboto", sans-serif;
+    color: #030c1d;
+}
+
+
+
+p{
+    color: #030c1d;
+    padding-left: 1.5%;
+    padding-right: 1%;
+    font-family: "Roboto", sans-serif;
+}
+b{
+    color: #030c1d;
+    padding-left: 1.5%;
+    padding-right: 1%;
+    font-family: "Roboto", sans-serif;
+}
+h1{
+    color: #030c1d;
+    padding-left: 1%;
+    padding-right: 1%;
+    padding-top: 0.5%;
+    font-size: 46;
+}
+
+h3{
+    color: #030c1d;
+    padding: 1%;
+}
+
+
+.to_main{
+    height: 40px;
+    transition: 0.3s;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.to_main:hover{
+    background-color: rgb(175, 175, 175);
+}
+
+.closee{
+    height: 40px;
+    transition: 0.3s;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.closee:hover{
+    background-color: rgb(175, 175, 175);
+}
+
+.close{
+    height: 40px;
+    transition: 0.3s;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.close:hover{
+    background-color: rgb(255, 18, 18);
+}
+/*
+.win1 {
+    background: #170CA5;
+    background: linear-gradient(to right, #170CA5 0%, #BCBCBC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win3 {
+    background: #1f15aa;
+    background: linear-gradient(to right, #1f15aa 0%, #BCBCBC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win95 {
+    background: #F0693B;
+    background: linear-gradient(to right, #F0693B 0%, #4E8CC8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win98 {
+    background: #F0693B;
+    background: linear-gradient(to right, #F0693B 0%, #4E8CC8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win2000 {
+    background: #DF5613;
+    background: linear-gradient(to right, #DF5613 0%, #152B9B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.winME {
+    background: #66C168;
+    background: linear-gradient(to right, #66C168 0%, #152B9B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.winXP {
+    background: #567821;
+    background: linear-gradient(to left, #567821 0%, #89AEEF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.winVista {
+    background: #183052;
+    background: linear-gradient(to bottom, #183052 0%, #59A4C8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win7 {
+    background: #183052;
+    background: linear-gradient(to bottom, #183052 0%, #59A4C8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.win8 {
+    color: #22aeec;
+}
+
+.win8-1 {
+    color: #22aeec;
+}
+
+.win10 {
+    color: #1f7ad4;
+}
+
+.win11 {
+    color: #1e7bd2;
+}
+
+.ms {
+    background: #FD0005;
+    background: linear-gradient(to right, #FD0005 0%, #FF01FA 34%, #FDFE3B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/*
+@media(max-width:2560px) {
+    .task-bar{
+        margin-top: 54%;
+    }
+}
+
+@media(max-width:1440px) {
+    .task-bar{
+        margin-top: 43%;
+    }
+}
+
+@media(max-width:1440px) {
+    .task-bar{
+        margin-top: 43%;
+    }
+}
